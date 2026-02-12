@@ -191,7 +191,7 @@ const generateWeather = (seasonName, days) => {
         {
             if(roll > tempMax)
             {
-                if(idx === season.length - 1)
+                if(idx === season.length - 2)
                     weath = season[idx]
                 else
                 {
